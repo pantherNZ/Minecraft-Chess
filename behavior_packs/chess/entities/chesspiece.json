@@ -1,0 +1,72 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "chess:chesspiece",
+      "is_spawnable": false,
+      "is_summonable": true
+    },
+    "components": {
+      "minecraft:variant": { "value": 0 },
+      "minecraft:skin_id": { "value": 0 },
+      "minecraft:pushable": { "is_pushable": false },
+      "minecraft:collision_box": {
+        "width": 0.5,
+        "height": 1.0
+      },
+      "minecraft:scale": {
+        "value": 1
+      },
+      "minecraft:physics": {
+        "has_collision": false,
+        "has_gravity": false
+      }
+    },
+    "component_groups": {
+      "chesspiece:white": { "minecraft:variant": { "value": 1 } },
+      "chesspiece:bishop": {
+        "minecraft:skin_id": { "value": 1 },
+        "minecraft:collision_box": {
+          "width": 0.5,
+          "height": 1.25
+        }
+      },
+      "chesspiece:knight": {
+        "minecraft:skin_id": { "value": 2 },
+        "minecraft:collision_box": {
+          "width": 0.5,
+          "height": 1.2
+        }
+      },
+      "chesspiece:rook": {
+        "minecraft:skin_id": { "value": 3 },
+        "minecraft:collision_box": {
+          "width": 0.5,
+          "height": 1.2
+        }
+      },
+      "chesspiece:queen": {
+        "minecraft:skin_id": { "value": 4 },
+        "minecraft:collision_box": {
+          "width": 0.5,
+          "height": 1.45
+        }
+      },
+      "chesspiece:king": {
+        "minecraft:skin_id": { "value": 5 },
+        "minecraft:collision_box": {
+          "width": 0.5,
+          "height": 1.5
+        }
+      }
+    },
+    "events": {
+      "chesspiecewhite": { "add": { "component_groups": ["chesspiece:white"] } },
+      "bishop": { "add": { "component_groups": ["chesspiece:bishop"] } },
+      "knight": { "add": { "component_groups": ["chesspiece:knight"] } },
+      "rook": { "add": { "component_groups": ["chesspiece:rook"] } },
+      "queen": { "add": { "component_groups": ["chesspiece:queen"] } },
+      "king": { "add": { "component_groups": ["chesspiece:king"] } }
+    }
+  }
+}

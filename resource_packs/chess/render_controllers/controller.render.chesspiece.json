@@ -1,0 +1,25 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.chesspiece": {
+      "arrays": {
+        "textures": {
+          "Array.variant": ["Texture.default", "Texture.white"]
+        },
+        "geometries": {
+          "Array.pieces": [
+            "Geometry.default",
+            "Geometry.bishop",
+            "Geometry.knight",
+            "Geometry.rook",
+            "Geometry.queen",
+            "Geometry.king"
+          ]
+        }
+      },
+      "geometry": "Array.pieces[ query.skin_id ]",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Array.variant[ query.variant ]"]
+    }
+  }
+}

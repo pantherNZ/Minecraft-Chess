@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "chess:tilehighlight",
+      "render_controllers": ["controller.render.default"],
+      "geometry": {
+        "default": "geometry.tilehighlight"
+      },
+      "textures": {
+        "default": "textures/entity/tilehighlight"
+      },
+      "materials": {
+        "default": "entity"
+      }
+    }
+  }
+}

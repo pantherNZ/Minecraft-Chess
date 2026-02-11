@@ -1,0 +1,75 @@
+Arguments: 
+  C:\Program Files\nodejs\node.exe C:\Users\alexander.denford\AppData\Roaming\npm\node_modules\yarn\bin\yarn.js install
+
+PATH: 
+  C:\Program Files (x86)\SCE\Common\SceVSI-VS17\bin;C:\Program Files (x86)\SCE\Common\SN-DBS\bin;C:\Program Files\Microsoft\jdk-11.0.16.101-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files (x86)\Incredibuild;C:\Program Files\CMake\bin;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\nodejs\;C:\Users\alexander.denford\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\alexander.denford\AppData\Local\Programs\Python\Python311\;C:\Users\alexander.denford\AppData\Local\Microsoft\WindowsApps;C:\Users\alexander.denford\.dotnet\tools;C:\Users\alexander.denford\AppData\Local\GitHubDesktop\bin;C:\Users\alexander.denford\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\alexander.denford\AppData\Roaming\npm;C:\Users\alexander.denford\Downloads\ninja-win;C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\Llvm\x64\bin;C:\Users\alexander.denford\Downloads\include-what-you-use-0.8-x86-win32\include-what-you-use\bin;
+
+Yarn version: 
+  1.22.19
+
+Node version: 
+  20.9.0
+
+Platform: 
+  win32 x64
+
+Trace: 
+  Error: https://registry.yarnpkg.com/eslint-config-minecraft-scripting: Not found
+      at params.callback [as _callback] (C:\Users\alexander.denford\AppData\Roaming\npm\node_modules\yarn\lib\cli.js:66145:18)
+      at self.callback (C:\Users\alexander.denford\AppData\Roaming\npm\node_modules\yarn\lib\cli.js:140890:22)
+      at Request.emit (node:events:514:28)
+      at Request.<anonymous> (C:\Users\alexander.denford\AppData\Roaming\npm\node_modules\yarn\lib\cli.js:141862:10)
+      at Request.emit (node:events:514:28)
+      at IncomingMessage.<anonymous> (C:\Users\alexander.denford\AppData\Roaming\npm\node_modules\yarn\lib\cli.js:141784:12)
+      at Object.onceWrapper (node:events:628:28)
+      at IncomingMessage.emit (node:events:526:35)
+      at endReadableNT (node:internal/streams/readable:1408:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+
+npm manifest: 
+  {
+    "name": "chessaddon",
+    "version": "0.1.0",
+    "productName": "Chess Addon",
+    "description": "Chess Addon",
+    "private": true,
+    "devDependencies": {
+      "@types/node": "^14.0.0 || ^16.0.0 || ^18.0.0",
+      "eslint-config-minecraft-scripting": "*",
+      "just-scripts": "^2.0.0",
+      "prettier": "^2.8.2",
+      "react": "^17.0.2",
+      "rimraf": "^3.0.2",
+      "ts-node": "^10.9.1",
+      "tsconfig": "*",
+      "vitest": "^0.25.2",
+      "del": "^6.0.0",
+      "gulp": "^4.0.2",
+      "gulp-cli": "^2.3.0",
+      "gulp-sourcemaps": "^3.0.0",
+      "gulp-typescript": "^6.0.0-alpha.1",
+      "source-map": "^0.7.4",
+      "typescript": "^4.4.3"
+    },
+    "scripts": {
+      "enablemcloopback": "CheckNetIsolation.exe LoopbackExempt -a -p=S-1-15-2-1958404141-86561845-1752920682-3514627264-368642714-62675701-733520436",
+      "enablemcpreviewloopback": "CheckNetIsolation.exe LoopbackExempt -a -p=S-1-15-2-424268864-5579737-879501358-346833251-474568803-887069379-4040235476"
+    },
+    "dependencies": {
+      "@minecraft/server": "^1.10.0-beta",
+      "@minecraft/server-ui": "^1.2.0-beta",
+      "decode-uri-component": "^0.2.2",
+      "@minecraft/vanilla-data": "^1.20.60"
+    },
+    "overrides": {
+      "@minecraft/server-ui": {
+        "@minecraft/server": "1.10.0-beta"
+      }
+    }
+  }
+
+yarn manifest: 
+  No manifest
+
+Lockfile: 
+  No lockfile

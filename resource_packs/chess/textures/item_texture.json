@@ -1,0 +1,13 @@
+{
+    "resource_pack_name": "chess",
+    "texture_name": "atlas.items",
+    "texture_data": {
+        "chess_tool": {
+            "textures": "textures/items/chess_tool"
+        },
+        
+        "chess_board": {
+            "textures": "textures/items/chess_board"
+        }
+    }
+}

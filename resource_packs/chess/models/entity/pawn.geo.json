@@ -1,0 +1,37 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.pawn",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "bb_main2",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{"origin": [-4, 0, -4], "size": [8, 3, 8], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bb_main",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{"origin": [-2.5, 0, -2.5], "size": [5, 11, 5], "uv": [4, 4]},
+						{"origin": [-2.75, 9, -2.75], "size": [5.5, 5, 5.5], "uv": [3, 3]},
+						{"origin": [-3, 7, -3], "size": [6, 1, 6], "uv": [2, 2]}
+					]
+				},
+				{
+					"name": "Row6",
+					"pivot": [0, 0, 37]
+				}
+			]
+		}
+	]
+}

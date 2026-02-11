@@ -1,0 +1,7 @@
+we don't support fbx/ojb models?!
+set texture via script
+"render_controllers" missing from entity json file just means it never renders, no warning or errors...
+'variant' example in examples is confusing that it is a custom component
+no fucking errors on ANYTHING in json
+defining contents file manually, means mc won't generate a new one but will use it and break (if not valid)
+contents file has NO ERRORS on invalid paths

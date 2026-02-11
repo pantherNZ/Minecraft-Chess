@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "chess:chessboard",
+      "render_controllers": ["controller.render.default"],
+      "geometry": {
+        "default": "geometry.chessboard"
+      },
+      "textures": {
+        "default": "textures/entity/chessboard"
+      },
+      "materials": {
+        "default": "entity"
+      }
+    }
+  }
+}
